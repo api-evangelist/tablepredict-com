@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tablepredict-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+TablePredict provides an online platform for football fans to create and share league table predictions, participate in community games, and earn badges. Users can predict outcomes for multiple leagues, join competitions, and track their rankings without any betting or financial transactions. The service includes features such as Team Battles, Match Picks, Fan Votes, and a supporter‑campaign hub, all managed via password‑less email sign‑in. TablePredict emphasizes privacy, offering a clear policy and terms of service, and operates as an entertainment and comparison tool.
 
-**Areas:** Prediction Games · Leaderboard · Community
+**Areas:** Sports · Gaming · Community · Entertainment · Football
 
 ## TablePredict on APIs.io
 
@@ -93,18 +93,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 8.0** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 9.0** — minimal · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 37.5 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 9.5 |
 | Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -130,9 +130,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
